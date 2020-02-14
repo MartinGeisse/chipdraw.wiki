@@ -1,4 +1,4 @@
-[And4X1](And4X1.mag)
+[And4X1](./And4X1.mag)
 [ThreeStateInverterSingleEnableX1](ThreeStateInverterSingleEnableX1.mag)
 [NandX2](NandX2.mag)
 [NorX1](NorX1.mag)
